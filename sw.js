@@ -1,38 +1,17 @@
-/* Service worker do app Força — gerado no build. Não editar dist/sw.js à mão. */
-const VERSION = '640cce6794a2';
-const CACHE = `forca-${VERSION}`;
-const PRECACHE = ["./","./assets/coach-female-BfOZdod5.glb","./assets/coach-male-ld5ETPm0.glb","./assets/index-17fTJHuj.css","./assets/index-DMKX1Dwq.js","./assets/scene-0MiYCMmn.js","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./icon.svg","./manifest.webmanifest"];
-
-self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((cache) => cache.addAll(PRECACHE.map((f) => new Request(f, { cache: 'reload' }))))
-      .then(() => self.skipWaiting()),
-  );
-});
+/* Desliga o service worker antigo, de quando o app ficava na raiz do site.
+   Agora o app fica em app/ (com o próprio service worker) e a raiz é o site.
+   Os dados do app (localStorage) não são afetados: ficam no mesmo endereço. */
+self.addEventListener('install', () => self.skipWaiting());
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches
-      .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('forca-') && k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim()),
+    (async () => {
+      const keys = await caches.keys();
+      // Só os caches antigos ("forca-<versão>"); os do app novo são "forca-app-...".
+      await Promise.all(keys.filter((k) => k.startsWith('forca-') && !k.startsWith('forca-app-')).map((k) => caches.delete(k)));
+      await self.registration.unregister();
+      const janelas = await self.clients.matchAll({ type: 'window' });
+      for (const j of janelas) j.navigate(j.url);
+    })(),
   );
-});
-
-self.addEventListener('fetch', (event) => {
-  const req = event.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return; // nunca intercepta outros sites
-
-  if (req.mode === 'navigate') {
-    // App de uma página só: qualquer navegação abre o index.html guardado.
-    event.respondWith(caches.match('./', { ignoreVary: true }).then((hit) => hit || fetch(req)));
-    return;
-  }
-
-  // ignoreVary: alguns servidores mandam "Vary: Origin", o que impediria achar o arquivo guardado.
-  event.respondWith(caches.match(req, { ignoreVary: true }).then((hit) => hit || fetch(req)));
 });

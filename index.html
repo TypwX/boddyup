@@ -1,23 +1,302 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data: blob:; font-src &#39;self&#39;; connect-src &#39;self&#39; blob:; manifest-src &#39;self&#39;; worker-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Força: treino em casa, sem equipamento, no seu ritmo</title>
+  <meta name="description" content="Treinos guiados de 20 a 60 minutos para fazer em casa, sem equipamento. Ilustrações mostram cada movimento, o app sobe o nível na hora certa e ainda ajuda com a comida e a evolução do corpo.">
+  <link rel="canonical" href="https://typwx.github.io/forca/">
+  <meta name="theme-color" content="#5b3fd1">
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="referrer" content="no-referrer" />
-    <meta name="theme-color" content="#f6f3ff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#16131f" media="(prefers-color-scheme: dark)" />
-    <meta name="description" content="Treinos em casa, comida e evolução do corpo." />
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="./icon-192.png" />
-    <title>Força</title>
-    <script type="module" crossorigin src="./assets/index-DMKX1Dwq.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-17fTJHuj.css">
-  </head>
-  <body>
-    <div id="app"></div>
-    <noscript>Este app precisa de JavaScript ativado.</noscript>
-  </body>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Força">
+  <meta property="og:title" content="Força: treino em casa, sem equipamento, no seu ritmo">
+  <meta property="og:description" content="Treinos guiados com ilustrações de cada movimento, progressão automática, comida e evolução do corpo. Direto no celular.">
+  <meta property="og:url" content="https://typwx.github.io/forca/">
+  <meta property="og:image" content="https://typwx.github.io/forca/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="As duas pessoas que demonstram os exercícios no app Força">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="app/icon-192.png">
+  <link rel="apple-touch-icon" href="app/icon-192.png">
+  <link rel="stylesheet" href="estilo.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="site.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Força",
+    "description": "Treinos guiados em casa, sem equipamento, com ilustrações de cada movimento, progressão automática, registro de comida e evolução do corpo.",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Android (Chrome)",
+    "inLanguage": "pt-BR",
+    "url": "https://typwx.github.io/forca/"
+  }
+  </script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="largura topo-linha">
+      <a class="marca" href="./" aria-label="Força, início">
+        <img src="app/icon-192.png" alt="" width="36" height="36">
+        <span>Força</span>
+      </a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#exercicios">Exercícios</a>
+        <a href="#perguntas">Perguntas</a>
+      </nav>
+      <a class="botao botao-pequeno" href="app/">Entrar</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Abertura -->
+    <section class="abertura">
+      <div class="largura abertura-grade">
+        <div class="abertura-texto">
+          <p class="selo">Treino em casa · sem equipamento</p>
+          <h1>Fique mais forte em casa, <span class="destaque">no seu ritmo.</span></h1>
+          <p class="lead">
+            Treinos guiados de 20 a 60 minutos, com ilustrações que mostram cada movimento.
+            Você só precisa de uma cadeira, uma toalha e vontade. O app cuida do resto e sobe o nível quando você estiver pronta ou pronto.
+          </p>
+          <div class="acoes">
+            <a class="botao" href="app/">Começar agora</a>
+            <a class="botao botao-claro" href="#como-funciona">Ver como funciona</a>
+          </div>
+          <ul class="garantias">
+            <li>Funciona sem internet</li>
+            <li>Sem propaganda</li>
+            <li>Instala na tela do celular</li>
+          </ul>
+        </div>
+
+        <div class="abertura-arte" aria-hidden="true">
+          <div class="halo"></div>
+          <img class="pessoa pessoa-mulher" src="app/arte/mulher/retrato.webp" alt="" width="196" height="640">
+          <img class="pessoa pessoa-homem" src="app/arte/homem/retrato.webp" alt="" width="224" height="640">
+          <div class="cartao-flutuante cartao-sequencia">
+            <span class="emoji">🔥</span>
+            <span><strong>5 dias</strong><br>seguidos</span>
+          </div>
+          <div class="cartao-flutuante cartao-nivel">
+            <span class="check">✓</span>
+            <span><strong>Nível 2</strong><br>desbloqueado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Números -->
+    <section class="numeros" aria-label="O app em números">
+      <div class="largura numeros-grade">
+        <div><strong>18</strong><span>exercícios</span></div>
+        <div><strong>38</strong><span>níveis, do mais fácil ao desafio</span></div>
+        <div><strong>20–60</strong><span>minutos por dia, você escolhe</span></div>
+        <div><strong>0</strong><span>equipamento de academia</span></div>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section id="como-funciona" class="secao">
+      <div class="largura">
+        <p class="sobretitulo">Como funciona</p>
+        <h2>Abra o app, veja o treino do dia e siga.</h2>
+        <ol class="passos">
+          <li>
+            <span class="passo-num">1</span>
+            <h3>Diga como você está hoje</h3>
+            <p>Dia bom, mais ou menos ou difícil. Em dia difícil, o app sugere uma sessão suave, e descansar também conta na sua sequência.</p>
+          </li>
+          <li>
+            <span class="passo-num">2</span>
+            <h3>Siga o treino guiado</h3>
+            <p>Cada exercício mostra a posição inicial e a final, o passo a passo, a meta de repetições, o cronômetro e o descanso com bipe.</p>
+          </li>
+          <li>
+            <span class="passo-num">3</span>
+            <h3>Suba de nível sem pensar</h3>
+            <p>Bateu o topo da meta em todas as séries? O app sugere o próximo nível. Do “sentar e levantar da cadeira” ao agachamento búlgaro.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Exercícios -->
+    <section id="exercicios" class="secao secao-cor">
+      <div class="largura">
+        <p class="sobretitulo">Veja como é</p>
+        <h2>Ilustrações que mostram o movimento certo.</h2>
+        <p class="secao-lead">Nada de adivinhar pelo nome do exercício: você vê o começo e o fim de cada repetição, com o corpo na posição correta.</p>
+
+        <div class="troca-pessoa" role="radiogroup" aria-label="Quem demonstra" hidden>
+          <button type="button" role="radio" aria-checked="false" data-quem="mulher">Mulher</button>
+          <button type="button" role="radio" aria-checked="true" data-quem="homem">Homem</button>
+        </div>
+
+        <div class="demos">
+          <figure class="demo-cartao">
+            <div class="demo" data-chave="agachamento-0">
+              <img class="demo-inicio" src="app/arte/homem/agachamento-0-0.webp" alt="" loading="lazy">
+              <img class="demo-fim" src="app/arte/homem/agachamento-0-1.webp" alt="" loading="lazy">
+            </div>
+            <figcaption><strong>Sentar e levantar da cadeira</strong><span>Agachamento · nível 1</span></figcaption>
+          </figure>
+          <figure class="demo-cartao">
+            <div class="demo" data-chave="flexao-0">
+              <img class="demo-inicio" src="app/arte/homem/flexao-0-0.webp" alt="" loading="lazy">
+              <img class="demo-fim" src="app/arte/homem/flexao-0-1.webp" alt="" loading="lazy">
+            </div>
+            <figcaption><strong>Flexão na parede</strong><span>Flexão · nível 1</span></figcaption>
+          </figure>
+          <figure class="demo-cartao">
+            <div class="demo" data-chave="ponte-0">
+              <img class="demo-inicio" src="app/arte/homem/ponte-0-0.webp" alt="" loading="lazy">
+              <img class="demo-fim" src="app/arte/homem/ponte-0-1.webp" alt="" loading="lazy">
+            </div>
+            <figcaption><strong>Ponte de glúteo</strong><span>Ponte · nível 1</span></figcaption>
+          </figure>
+          <figure class="demo-cartao">
+            <div class="demo" data-chave="afundo-0">
+              <img class="demo-inicio" src="app/arte/homem/afundo-0-0.webp" alt="" loading="lazy">
+              <img class="demo-fim" src="app/arte/homem/afundo-0-1.webp" alt="" loading="lazy">
+            </div>
+            <figcaption><strong>Afundo com apoio</strong><span>Afundo · nível 1</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="secao">
+      <div class="largura">
+        <p class="sobretitulo">Tudo em um lugar</p>
+        <h2>Treino, comida e evolução no mesmo app.</h2>
+        <div class="beneficios">
+          <article>
+            <span class="icone" aria-hidden="true">🏠</span>
+            <h3>Só o que você tem em casa</h3>
+            <p>Cadeira, parede, toalha, mochila e um colchonete. Sem halter, sem aparelho, sem mensalidade de academia.</p>
+          </article>
+          <article>
+            <span class="icone" aria-hidden="true">📅</span>
+            <h3>Semana montada para você</h3>
+            <p>Força, cardio e dias leves se alternam. Os treinos de força trocam entre peito, braços e barriga e coxas, peito e barriga.</p>
+          </article>
+          <article>
+            <span class="icone" aria-hidden="true">📈</span>
+            <h3>Progressão automática</h3>
+            <p>Cada exercício tem níveis. Quando ficar fácil, o app avisa que é hora de subir. Sem planilha, sem cálculo.</p>
+          </article>
+          <article>
+            <span class="icone" aria-hidden="true">🍽️</span>
+            <h3>Comida sem complicação</h3>
+            <p>Suas refeições favoritas com um toque, alimentos da tabela TACO e uma meta de proteína feita para o seu peso.</p>
+          </article>
+          <article>
+            <span class="icone" aria-hidden="true">⚖️</span>
+            <h3>Evolução do corpo</h3>
+            <p>Peso com gráfico e medidas, para você ver o resultado aparecer semana após semana.</p>
+          </article>
+          <article>
+            <span class="icone" aria-hidden="true">📴</span>
+            <h3>Funciona sem internet</h3>
+            <p>Depois de aberto uma vez, o app funciona offline. Dá para treinar no quarto, no quintal ou na viagem.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Semana -->
+    <section class="secao secao-cor">
+      <div class="largura">
+        <p class="sobretitulo">A semana</p>
+        <h2>Equilíbrio entre força, cardio e descanso.</h2>
+        <div class="semana" role="list">
+          <div role="listitem" class="dia dia-cardio"><span>Dom</span><strong>Cardio</strong></div>
+          <div role="listitem" class="dia dia-forca"><span>Seg</span><strong>Força</strong></div>
+          <div role="listitem" class="dia dia-leve"><span>Ter</span><strong>Leve</strong></div>
+          <div role="listitem" class="dia dia-forca"><span>Qua</span><strong>Força</strong></div>
+          <div role="listitem" class="dia dia-cardio"><span>Qui</span><strong>Cardio</strong></div>
+          <div role="listitem" class="dia dia-forca"><span>Sex</span><strong>Força</strong></div>
+          <div role="listitem" class="dia dia-leve"><span>Sáb</span><strong>Leve</strong></div>
+        </div>
+        <p class="nota-semana">Os dias de força alternam dois treinos: <strong>A</strong> (peito, braços e barriga) e <strong>B</strong> (coxas, peito e barriga).</p>
+      </div>
+    </section>
+
+    <!-- Quem demonstra -->
+    <section class="secao">
+      <div class="largura quem-grade">
+        <div class="quem-arte" aria-hidden="true">
+          <img src="app/arte/mulher/retrato.webp" alt="" width="196" height="640" loading="lazy">
+          <img src="app/arte/homem/retrato.webp" alt="" width="224" height="640" loading="lazy">
+        </div>
+        <div>
+          <p class="sobretitulo">Quem treina com você</p>
+          <h2>Escolha quem demonstra os exercícios.</h2>
+          <p class="secao-lead">Uma mulher ou um homem, com o mesmo cuidado em cada movimento. Dá para trocar quando quiser, nos ajustes do app.</p>
+          <a class="botao" href="app/">Começar agora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perguntas -->
+    <section id="perguntas" class="secao secao-cor">
+      <div class="largura estreita">
+        <p class="sobretitulo">Perguntas</p>
+        <h2>Dúvidas comuns</h2>
+        <details>
+          <summary>Preciso de algum equipamento?</summary>
+          <p>Não. Os exercícios usam o peso do corpo e coisas que você já tem: cadeira, parede, toalha, mochila e, se tiver, um colchonete.</p>
+        </details>
+        <details>
+          <summary>Nunca treinei. Consigo fazer?</summary>
+          <p>Sim. Todo exercício começa num nível bem fácil, como sentar e levantar da cadeira ou flexão na parede. O app só sugere subir quando você bate a meta.</p>
+        </details>
+        <details>
+          <summary>Quanto tempo leva por dia?</summary>
+          <p>Você escolhe: 20, 30, 45 ou 60 minutos. O treino do dia é montado para caber nesse tempo.</p>
+        </details>
+        <details>
+          <summary>Como instalo no celular?</summary>
+          <p>Abra o app no Chrome do Android, toque no menu ⋮ e em “Instalar app” ou “Adicionar à tela inicial”. Ele aparece como um aplicativo e funciona sem internet.</p>
+        </details>
+        <details>
+          <summary>E os meus dados?</summary>
+          <p>Ficam guardados no seu celular. Não há propaganda nem rastreadores. Dá para salvar um backup e restaurar em outro aparelho. Leia a <a href="privacidade.html">política de privacidade</a>.</p>
+        </details>
+        <details>
+          <summary>Substitui um profissional de saúde?</summary>
+          <p>Não. O app é uma ferramenta de apoio. Se tiver alguma condição de saúde, converse com seu médico ou fisioterapeuta antes de começar. Se sentir dor forte, tontura ou falta de ar, pare o exercício.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section class="final">
+      <div class="largura final-caixa">
+        <h2>Seu próximo treino começa na sala de casa.</h2>
+        <p>Abra o app, escolha quanto tempo você tem hoje e siga a primeira série.</p>
+        <a class="botao botao-branco" href="app/">Começar agora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="largura rodape-linha">
+      <span>© 2026 Força</span>
+      <a href="privacidade.html">Privacidade</a>
+      <span class="rodape-aviso">Ferramenta de apoio. Não substitui orientação médica.</span>
+    </div>
+  </footer>
+</body>
 </html>
