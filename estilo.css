@@ -1,4 +1,4 @@
-/* Site do Força — página de apresentação. Mesmas cores do app. */
+/* Site do BoddyUP — página de apresentação. Mesmas cores do app. */
 :root {
   --fundo: #f7f5ff;
   --superficie: #ffffff;
@@ -190,6 +190,12 @@ p {
 
 .marca img {
   border-radius: 10px;
+}
+
+/* O "UP" do nome em coral, como na logo. */
+.marca em {
+  font-style: normal;
+  color: var(--coral);
 }
 
 .menu {

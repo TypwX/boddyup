@@ -1,4 +1,4 @@
-// Site do Força: detalhes de interação (a página funciona sem isto).
+// Site do BoddyUP: detalhes de interação (a página funciona sem isto).
 (() => {
   // Linha embaixo do topo depois de rolar.
   const topo = document.querySelector('.topo');
